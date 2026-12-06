@@ -190,6 +190,17 @@
     .nav-toggle{display:flex;}
     .skills-grid{grid-template-columns:1fr;}
   }
+
+  /* ---------- portrait ---------- */
+  .hero-id{display:flex; align-items:center; gap:20px; margin-bottom:20px;}
+  .hero-id h1{margin-bottom:6px;}
+  .hero-id .role{margin:0;}
+  .portrait{
+    width:112px; height:112px; flex:none; border-radius:50%; object-fit:cover;
+    border:2px solid var(--blue); padding:3px; background:var(--bg);
+    box-shadow:0 0 0 6px rgba(122,162,247,0.12);
+  }
+  @media (max-width:760px){ .portrait{width:84px; height:84px;} .hero-id{gap:16px;} }
 </style>
 </head>
 <body>
@@ -223,8 +234,13 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
-        <h1>Mikail Sayan</h1>
-        <p class="role">Frontend Developer</p>
+        <div class="hero-id">
+          <img class="portrait" src="portrait.webp" width="112" height="112" alt="Porträt von Mikail Sayan">
+          <div>
+            <h1>Mikail Sayan</h1>
+            <p class="role">Frontend Developer</p>
+          </div>
+        </div>
         <p class="pitch">Ich baue durchdachte, sauber gestaltete Frontends mit Vue.js und TypeScript — mit einem besonderen Faible für UI/UX und Design Systems.</p>
         <div class="cta-row">
           <a class="btn btn-primary" id="cvBtnHero" href="Mikail_Sayan_Lebenslauf.pdf" download="Mikail_Sayan_Lebenslauf.pdf">
